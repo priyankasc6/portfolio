@@ -1,0 +1,19 @@
+/* Hero Section */
+.hero {
+  height: 100vh;
+  background: linear-gradient(to right, #007bff, #6610f2);
+}
+
+/* Section Headings */
+h2 {
+  font-weight: bold;
+}
+
+/* Cards */
+.card {
+  border-radius: 12px;
+  transition: transform 0.2s;
+}
+.card:hover {
+  transform: scale(1.05);
+}
